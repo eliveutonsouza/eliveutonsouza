@@ -1,0 +1,21 @@
+{
+  "name": "Eliveuton Souza",
+  "role": "Software Engineer · IA & Automação",
+  "location": "Minas Gerais, Brasil",
+  "site": "eliveutonsouza.com",
+  "about": "Engenheiro de software focado em produtos com IA e sistemas de automação. Construo de ponta a ponta: do app e da API até a infraestrutura self-hosted. Atendimento omnichannel, agentes, RAG e integrações de pagamento são o meu dia a dia.",
+  "projects": [
+    { "id": "omnexia", "title": "Omnexia", "desc": "SaaS de atendimento omnichannel com IA para WhatsApp e Instagram.", "tags": ["Next.js", "Supabase", "n8n"], "status": "Em construção", "private": true },
+    { "id": "lumora", "title": "Lumora", "desc": "App de leitura cinematográfica: a IA adapta visual e música à emoção do texto.", "tags": ["Next.js 15", "Tailwind", "Web Audio"], "status": "Em construção", "private": true },
+    { "id": "fintrack", "title": "FinTrack", "desc": "Finanças pessoais em BRL, com servidor MCP para consultar e lançar dados por IA.", "tags": ["TypeScript", "MCP", "Supabase"], "status": "Em produção", "private": true },
+    { "id": "stoqmate", "title": "Stoqmate", "desc": "Controle de estoque multi-loja com IA.", "tags": ["JavaScript"], "status": "Público", "private": false, "url": "https://github.com/eliveutonsouza/stoqmate" },
+    { "id": "yui", "title": "Yui Console", "desc": "Central pessoal de IA: a Yui (voz e texto) orquestra agentes Claude Code na sua VPS.", "tags": ["TypeScript", "Agentes"], "status": "Público", "private": false, "url": "https://github.com/eliveutonsouza/atria-os" },
+    { "id": "n8n-mp", "title": "n8n · Mercado Pago", "desc": "Node customizado do n8n para PIX, assinaturas recorrentes e webhooks do Mercado Pago.", "tags": ["TypeScript", "n8n", "MIT"], "status": "Público", "private": false, "url": "https://github.com/eliveutonsouza/n8n-nodes-mercadopago-flow" }
+  ],
+  "stack": [
+    { "group": "Linguagens e frameworks", "items": ["TypeScript", "JavaScript", "React", "Next.js", "Node.js", "NestJS"] },
+    { "group": "IA e automação", "items": ["Claude", "OpenAI", "LangChain", "RAG", "n8n", "MCP"] },
+    { "group": "Dados e infraestrutura", "items": ["PostgreSQL", "Supabase", "Docker", "Traefik", "Linux", "VPS"] },
+    { "group": "Interface", "items": ["Tailwind", "shadcn/ui", "Figma"] }
+  ]
+}

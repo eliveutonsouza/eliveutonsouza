@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="90" viewBox="0 0 880 90" role="img" aria-label="Obrigado pela visita"><title>Obrigado pela visita</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111c2e"/></linearGradient></defs>
+<rect width="880" height="90" rx="14" fill="url(#g)" stroke="#30363d"/>
+<text x="440" y="48" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#e6edf3">Construindo na interseção entre software, IA e automação.</text>
+<text x="440" y="70" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#3fb950">// obrigado pela visita</text></svg>
